@@ -1,34 +1,29 @@
 [![progress-banner](https://backend.codecrafters.io/progress/shell/8682a6cf-166a-45db-ae4c-26a1381a006d)](https://app.codecrafters.io/users/codecrafters-bot?r=2qF)
 
-This is a starting point for JavaScript solutions to the
-["Build Your Own Shell" Challenge](https://app.codecrafters.io/courses/shell/overview).
+# Build Your Own Shell (JavaScript)
 
-In this challenge, you'll build your own POSIX compliant shell that's capable of
-interpreting shell commands, running external programs and builtin commands like
-cd, pwd, echo and more. Along the way, you'll learn about shell command parsing,
-REPLs, builtin commands, and more.
+This repository contains a JavaScript solution for the [CodeCrafters Build Your Own Shell challenge](https://app.codecrafters.io/courses/shell/overview). The goal is to build a shell that can parse commands, run external programs, and implement built-in commands.
 
-**Note**: If you're viewing this repo on GitHub, head over to
-[codecrafters.io](https://codecrafters.io) to try the challenge.
+## Requirements
 
-# Passing the first stage
+- Node.js 21
 
-The entry point for your `shell` implementation is in `app/main.js`. Study and
-uncomment the relevant code, and push your changes to pass the first stage:
+## Run locally
+
+Run the shell with the repository's launcher:
 
 ```sh
-git commit -am "pass 1st stage" # any msg
-git push origin master
+./your_program.sh
 ```
 
-Time to move on to the next stage!
+Alternatively, start the implementation directly through npm:
 
-# Stage 2 & beyond
+```sh
+npm run dev
+```
 
-Note: This section is for stages 2 and beyond.
+The shell implementation is in `app/main.js`. The local launcher runs that file with Node.js.
 
-1. Ensure you have `node (21)` installed locally
-1. Run `./your_program.sh` to run your program, which is implemented in
-   `app/main.js`.
-1. Commit your changes and run `git push origin master` to submit your solution
-   to CodeCrafters. Test output will be streamed to your terminal.
+## Submit to CodeCrafters
+
+Commit your changes and push them to the Git branch connected to your CodeCrafters challenge. The challenge runs against the pushed changes and streams test output to your terminal.
